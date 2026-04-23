@@ -2,13 +2,6 @@
 
 ---
 
-## Video reference for this lecture is the following:
-
-[![Watch the video](https://img.youtube.com/vi/9LXZm0Fryfw/maxresdefault.jpg)](https://www.youtube.com/watch?v=9LXZm0Fryfw&ab_channel=CloudWithVarJosh)
-
----
-## ⭐ Support the Project  
-If this **repository** helps you, give it a ⭐ to show your support and help others discover it! 
 
 ---
 
